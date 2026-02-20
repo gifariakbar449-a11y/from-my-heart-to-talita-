@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maaf Untuk Talita Amirahh</title>
+
+<style>
+:root{
+  --bg:#040406;
+  --card:#0e0e14;
+  --text:#f4f4f6;
+  --rose:#b11226;
+  --soft:#d6a3ad;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body{
+  background:radial-gradient(circle at top,#0a0a12,#040406);
+  color:var(--text);
+  height:100vh;
+  overflow:hidden;
+}
+
+/* 🌹 MAWAR BACKGROUND */
+.roses{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(177,18,38,.25), transparent 35%),
+    radial-gradient(circle at 90% 80%, rgba(177,18,38,.2), transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(177,18,38,.15), transparent 45%);
+  animation: breathe 10s ease-in-out infinite;
+}
+
+@keyframes breathe{
+  0%,100%{opacity:.6}
+  50%{opacity:.9}
+}
+
+/* 🌹 MAWAR MELAYANG */
+.rose{
+  position:absolute;
+  font-size:22px;
+  opacity:.25;
+  animation: float 14s linear infinite;
+}
+
+@keyframes float{
+  from{transform:translateY(110vh) rotate(0deg)}
+  to{transform:translateY(-10vh) rotate(360deg)}
+}
+
+/* SLIDE */
+.slide{
+  position:absolute;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:22px;
+  opacity:0;
+  transform:translateY(50px) scale(.95);
+  filter:blur(8px);
+  transition:all 1.2s ease;
+}
+
+.slide.active{
+  opacity:1;
+  transform:translateY(0) scale(1);
+  filter:blur(0);
+}
+
+/* CARD */
+.card{
+  max-width:540px;
+  background:linear-gradient(180deg,rgba(20,20,30,.8),rgba(10,10,16,.85));
+  border-radius:22px;
+  padding:28px;
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,.04),
+    0 30px 80px rgba(0,0,0,.7);
+}
+
+h1,h2{
+  color:var(--soft);
+  margin-bottom:16px;
+  letter-spacing:.5px;
+}
+
+p{
+  font-size:15.6px;
+  line-height:1.8;
+  margin-bottom:14px;
+  color:#eaeaf0;
+}
+
+/* BUTTON */
+.btn{
+  position:fixed;
+  bottom:22px;
+  left:50%;
+  transform:translateX(-50%);
+  background:linear-gradient(135deg,var(--rose),#7a0b1a);
+  color:#fff;
+  border:none;
+  padding:13px 26px;
+  border-radius:30px;
+  font-size:14px;
+  letter-spacing:.4px;
+  box-shadow:0 10px 30px rgba(177,18,38,.45);
+}
+
+/* MUSIC */
+audio{
+  position:fixed;
+  bottom:10px;
+  right:10px;
+  width:120px;
+  opacity:.4;
+}
+</style>
+</head>
+
+<body>
+
+<div class="roses"></div>
+
+<!-- 🌹 MAWAR EMOJI -->
+<span class="rose" style="left:8%;animation-delay:0s">🌹</span>
+<span class="rose" style="left:30%;animation-delay:3s">🌹</span>
+<span class="rose" style="left:55%;animation-delay:6s">🌹</span>
+<span class="rose" style="left:75%;animation-delay:1s">🌹</span>
+<span class="rose" style="left:90%;animation-delay:4s">🌹</span>
+
+<!-- 🎵 MUSIK PELAN -->
+<audio autoplay loop controls>
+  <source src="https://cdn.pixabay.com/audio/2023/03/06/audio_25f43f5c27.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SLIDE 1 -->
+<div class="slide active">
+  <div class="card">
+    <h1>Talita Amirahh 🌹</h1>
+    <p>
+      Halaman ini aku buat dengan hati yang penuh rasa bersalah.
+      Bukan buat terlihat baik,
+      tapi karena aku bener-bener nyesel
+      udah nyakitin kamu yang tulus percaya sama aku.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Aku sadar,
+      luka yang aku buat itu bukan hal kecil.
+      Kata-kata aku, sikap aku,
+      mungkin masih kebayang di kepala kamu sampai sekarang.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Kamu gak pernah minta aku jadi sempurna.
+      Kamu cuma pengen dihargai,
+      ditemenin,
+      dan diperlakukan dengan hati.
+      Tapi aku malah bikin kamu ngerasa sendirian.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Aku minta maaf…
+      bukan setengah-setengah.
+      Tapi sepenuh hati,
+      karena aku tau rasa sakit itu nyata,
+      dan aku penyebabnya.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Talita Amirahh,
+      maaf kalau aku bikin kamu kecewa,
+      bikin kamu ragu,
+      bahkan bikin kamu capek sama perasaan sendiri.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Aku ngerti kalau sekarang kamu butuh waktu.
+      Butuh jarak.
+      Dan aku bakal hormatin itu,
+      karena perasaan kamu lebih penting dari ego aku.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Aku cuma pengen kamu tau,
+      penyesalan ini bukan karena takut kehilangan,
+      tapi karena aku sadar
+      kamu pantas dapet versi aku yang lebih baik.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 8 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Kalau waktu bisa diulang,
+      aku pengen lebih jaga omongan,
+      lebih peka,
+      dan lebih mikirin perasaan kamu
+      sebelum ngelakuin apa pun.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 9 -->
+<div class="slide">
+  <div class="card">
+    <h2>Aku Akan Berusaha 🌹</h2>
+    <p>
+      Kali ini aku bener-bener serius.
+      Aku mau belajar dari kesalahan,
+      memperbaiki diri,
+      dan buktiin lewat sikap,
+      bukan cuma janji.
+    </p>
+  </div>
+</div>
+
+<!-- SLIDE 10 -->
+<div class="slide">
+  <div class="card">
+    <p>
+      Ini khusus buat kamu, Talita…
+      kalau suatu hari kamu mau buka hati lagi,
+      aku janji bakal jaga dengan lebih dewasa.
+      Terima kasih karena pernah percaya.
+      Aku minta maaf… dan aku sungguh-sungguh.
+    </p>
+  </div>
+</div>
+
+<button class="btn" onclick="next()">Lanjut</button>
+
+<script>
+let slides=document.querySelectorAll('.slide');
+let index=0;
+function next(){
+  slides[index].classList.remove('active');
+  index=(index+1)%slides.length;
+  slides[index].classList.add('active');
+}
+</script>
+
+</body>
+</html>
